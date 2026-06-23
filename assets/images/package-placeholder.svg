@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Replaceable Umrah package placeholder</title>
+  <desc id="desc">Travel documents and premium booking placeholder for Kaleva Travels website preview.</desc>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <rect x="112" y="120" width="976" height="560" rx="44" fill="#f7f1e6"/>
+  <rect x="220" y="220" width="380" height="330" rx="24" fill="#0f3d2e"/>
+  <rect x="625" y="255" width="345" height="250" rx="24" fill="#fff" stroke="#eadfca" stroke-width="8"/>
+  <path d="M285 305h250M285 374h190M285 443h230" stroke="#f7f1e6" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="805" cy="380" r="76" fill="#c8a24a" opacity=".22"/>
+  <path d="M773 418c22-72 65-119 131-142" fill="none" stroke="#0f3d2e" stroke-width="18" stroke-linecap="round"/>
+  <path d="M738 587h288" stroke="#c8a24a" stroke-width="16" stroke-linecap="round"/>
+  <path d="M215 625h560" stroke="#0f3d2e" stroke-width="14" stroke-linecap="round" opacity=".18"/>
+</svg>

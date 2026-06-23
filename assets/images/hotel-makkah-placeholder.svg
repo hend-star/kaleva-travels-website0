@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Replaceable Makkah hotel placeholder</title>
+  <desc id="desc">Premium hotel-style placeholder for Kaleva Travels website preview.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f7f1e6"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" x2="1">
+      <stop offset="0" stop-color="#0f3d2e"/>
+      <stop offset="1" stop-color="#1f6a50"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="980" cy="140" r="86" fill="#c8a24a" opacity=".18"/>
+  <rect x="150" y="210" width="900" height="430" rx="34" fill="#ffffff" stroke="#eadfca" stroke-width="8"/>
+  <rect x="230" y="290" width="210" height="350" rx="16" fill="url(#green)"/>
+  <rect x="495" y="245" width="210" height="395" rx="16" fill="#174c39"/>
+  <rect x="760" y="310" width="210" height="330" rx="16" fill="#226047"/>
+  <g fill="#f7f1e6" opacity=".92">
+    <rect x="270" y="335" width="42" height="54" rx="7"/>
+    <rect x="352" y="335" width="42" height="54" rx="7"/>
+    <rect x="535" y="300" width="42" height="54" rx="7"/>
+    <rect x="617" y="300" width="42" height="54" rx="7"/>
+    <rect x="800" y="360" width="42" height="54" rx="7"/>
+    <rect x="882" y="360" width="42" height="54" rx="7"/>
+    <rect x="270" y="430" width="42" height="54" rx="7"/>
+    <rect x="352" y="430" width="42" height="54" rx="7"/>
+    <rect x="535" y="405" width="42" height="54" rx="7"/>
+    <rect x="617" y="405" width="42" height="54" rx="7"/>
+    <rect x="800" y="465" width="42" height="54" rx="7"/>
+    <rect x="882" y="465" width="42" height="54" rx="7"/>
+  </g>
+  <path d="M135 640h930" stroke="#c8a24a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M220 705c170-55 320-55 450 0 120 48 235 44 350-10" fill="none" stroke="#0f3d2e" stroke-width="18" stroke-linecap="round" opacity=".2"/>
+</svg>

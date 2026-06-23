@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Replaceable gallery placeholder</title>
+  <desc id="desc">Elegant travel gallery placeholder for client photos.</desc>
+  <rect width="1200" height="800" fill="#0f3d2e"/>
+  <rect x="92" y="92" width="1016" height="616" rx="42" fill="#f7f1e6"/>
+  <rect x="150" y="150" width="290" height="220" rx="22" fill="#ffffff"/>
+  <rect x="455" y="150" width="290" height="220" rx="22" fill="#ffffff"/>
+  <rect x="760" y="150" width="290" height="220" rx="22" fill="#ffffff"/>
+  <rect x="150" y="395" width="443" height="255" rx="22" fill="#ffffff"/>
+  <rect x="608" y="395" width="442" height="255" rx="22" fill="#ffffff"/>
+  <g fill="#c8a24a" opacity=".34">
+    <circle cx="300" cy="235" r="54"/>
+    <circle cx="600" cy="235" r="54"/>
+    <circle cx="900" cy="235" r="54"/>
+  </g>
+  <path d="M195 330l78-72 70 48 52-38" fill="none" stroke="#0f3d2e" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+  <path d="M500 330l78-72 70 48 52-38" fill="none" stroke="#0f3d2e" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+  <path d="M805 330l78-72 70 48 52-38" fill="none" stroke="#0f3d2e" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+  <path d="M215 610l118-105 98 72 82-58" fill="none" stroke="#0f3d2e" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+  <path d="M675 610l118-105 98 72 82-58" fill="none" stroke="#0f3d2e" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+</svg>
